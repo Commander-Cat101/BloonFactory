@@ -2,8 +2,8 @@ namespace BloonFactory;
 
 public static class ModHelperData
 {
-    public const string WorksOnVersion = "53";
-    public const string Version = "1.2.0";
+    public const string WorksOnVersion = "58";
+    public const string Version = "1.2.1";
     public const string Name = "BloonFactory";
 
     public const string Description = "A mod for creating custom bloons";
