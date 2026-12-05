@@ -211,7 +211,7 @@ namespace BloonFactory.UI
                         SerializationHandler.CreateTemplate(name);
                         AddContent();
                     }
-                }), null));
+                }), ""));
                 PopupScreen.instance.SafelyQueue(screen => screen.ModifyField(tmpInputField =>
                 {
                     tmpInputField.textComponent.font = Fonts.Btd6FontBody;
